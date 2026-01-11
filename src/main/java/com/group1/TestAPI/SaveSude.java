@@ -1,0 +1,40 @@
+package com.group1.TestAPI;
+
+public class SaveSude {
+    private String firstName;
+    private String lastName;
+    private String gender;
+    private Integer age;
+    private String contactAddress;
+    private String status;
+    private String course;
+    private String schoolYear;
+
+    public SaveSude() {}
+
+    // === GETTERS & SETTERS ALWAYS AFTER FIELDS ===
+
+    public String getFirstName() { return firstName; }
+    public void setFirstName(String firstName) { this.firstName = firstName; }
+
+    public String getLastName() { return lastName; }
+    public void setLastName(String lastName) { this.lastName = lastName; }
+
+    public String getGender() { return gender; }
+    public void setGender(String gender) { this.gender = gender; }
+
+    public Integer getAge() { return age; }
+    public void setAge(Integer age) { this.age = age; }
+
+    public String getContactAddress() { return contactAddress; }
+    public void setContactAddress(String contactAddress) { this.contactAddress = contactAddress; }
+
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+
+    public String getCourse() { return course; }
+    public void setCourse(String course) { this.course = course; }
+
+    public String getSchoolYear() { return schoolYear; }
+    public void setSchoolYear(String schoolYear) { this.schoolYear = schoolYear; }
+}
